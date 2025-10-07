@@ -1,0 +1,4 @@
+-r test.txt
+rich
+watchdog
+Werkzeug==2.2.3
